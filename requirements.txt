@@ -1,0 +1,3 @@
+# Phase 1: bounded dependency ranges; lock with hashes in the supply-chain phase.
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
